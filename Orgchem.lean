@@ -1,0 +1,21 @@
+-- Root module of the `Orgchem` formal organic chemistry library.
+import Orgchem.Molecule
+import Orgchem.Substructure
+import Orgchem.ArrowPush
+import Orgchem.Reactions.Grignard
+import Orgchem.Smiles
+import Orgchem.SmilesExamples
+import Orgchem.Pericyclic
+import Orgchem.Redox
+import Orgchem.QualitativeOrder
+import Orgchem.Symmetry
+import Orgchem.Stereochem
+import Orgchem.ProtectingGroups
+import Orgchem.Tactics
+import Orgchem.IHD
+import Orgchem.Baldwin
+import Orgchem.CIP
+import Orgchem.Retrosynthesis
+import Orgchem.MassSpec
+import Orgchem.Resonance
+import Orgchem.Aromaticity

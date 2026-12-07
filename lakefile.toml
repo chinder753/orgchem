@@ -1,0 +1,91 @@
+name = "orgchem"
+version = "0.1.0"
+defaultTargets = ["orgchem"]
+testDriver = "orgchem_test"
+
+[[lean_lib]]
+name = "Orgchem"
+
+[[lean_exe]]
+name = "orgchem"
+root = "Main"
+
+[[lean_exe]]
+name = "orgchem_test"
+srcDir = "test"
+root = "Test"
+
+[[lean_lib]]
+name = "GrignardDemo"
+srcDir = "example"
+
+[[lean_lib]]
+name = "PericyclicDemo"
+srcDir = "example"
+
+[[lean_lib]]
+name = "RedoxDemo"
+srcDir = "example"
+
+[[lean_lib]]
+name = "PosetDemo"
+srcDir = "example"
+
+[[lean_lib]]
+name = "SymmetryDemo"
+srcDir = "example"
+
+[[lean_lib]]
+name = "StereochemDemo"
+srcDir = "example"
+
+[[lean_lib]]
+name = "ProtectingGroupsDemo"
+srcDir = "example"
+
+[[lean_lib]]
+name = "AromaticIHDDemo"
+srcDir = "example"
+
+[[lean_lib]]
+name = "BaldwinDemo"
+srcDir = "example"
+
+[[lean_lib]]
+name = "CIPDemo"
+srcDir = "example"
+
+[[lean_lib]]
+name = "RetrosynthesisDemo"
+srcDir = "example"
+
+[[lean_lib]]
+name = "ArrowPushDemo"
+srcDir = "example"
+
+[[lean_lib]]
+name = "SmilesStereoDemo"
+srcDir = "example"
+
+[[lean_lib]]
+name = "MassSpecDemo"
+srcDir = "example"
+
+[[lean_lib]]
+name = "ResonanceDemo"
+srcDir = "example"
+
+[[lean_lib]]
+name = "AromaticityDemo"
+srcDir = "example"
+
+[[lean_lib]]
+name = "Tutorial"
+srcDir = "tutorial"
+globs = [
+  "Tutorial",
+  "C01_Molecules_and_Validity.+",
+  "C02_Mechanisms_and_Reactivity.+",
+  "C03_Symmetry_and_Stereochemistry.+",
+  "C04_MetaChemistry_and_Synthesis.+",
+]

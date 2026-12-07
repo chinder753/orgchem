@@ -1,0 +1,8 @@
+-- `Orgchem` 分章动手教程（结构仿照 Mathematics in Lean）
+import C01_Molecules_and_Validity.S01_Smiles_and_Conservation
+import C02_Mechanisms_and_Reactivity.S01_Grignard_and_Substructure
+import C02_Mechanisms_and_Reactivity.S02_ArrowPush_and_Resonance
+import C03_Symmetry_and_Stereochemistry.S01_CIP_and_SmilesStereo
+import C03_Symmetry_and_Stereochemistry.S02_NMR_and_SN2
+import C04_MetaChemistry_and_Synthesis.S01_Pericyclic_and_Aromaticity
+import C04_MetaChemistry_and_Synthesis.S02_Redox_Poset_and_Planning
